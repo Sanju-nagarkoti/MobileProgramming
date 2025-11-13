@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:stretchColumns="1"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Class Subject Routine"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="10dp" />
+
+    <!-- Table Header -->
+    <TableRow>
+        <TextView
+            android:text="Day"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="#DADADA" />
+
+        <TextView
+            android:text="Subjects"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="#DADADA" />
+    </TableRow>
+    <!-- Sunday -->
+    <TableRow>
+        <TextView
+            android:text="Sunday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Maths, English, Nepali"
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Monday -->
+    <TableRow>
+        <TextView
+            android:text="Monday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Maths, English, Science"
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Tuesday -->
+    <TableRow>
+        <TextView
+            android:text="Tuesday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Computer, Nepali, Social"
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Wednesday -->
+    <TableRow>
+        <TextView
+            android:text="Wednesday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Science, English, E.P.H."
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Thursday -->
+    <TableRow>
+        <TextView
+            android:text="Thursday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Maths, Computer, Nepali"
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Friday -->
+    <TableRow>
+        <TextView
+            android:text="Friday"
+            android:padding="8dp" />
+        <TextView
+            android:text="Social, English, Drawing"
+            android:padding="8dp" />
+    </TableRow>
+
+</TableLayout>

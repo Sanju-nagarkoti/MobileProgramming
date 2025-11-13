@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+        <TextView
+            android:id="@+id/title_hello_there"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:paddingTop="20dp"
+            android:layout_marginTop="20dp"
+            android:text="Hello World!" />
+
+        <TextView
+            android:id="@+id/title_hello"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="welcome to samriddhi!" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="enter your email"
+            android:inputType="textEmailAddress"
+            android:layout_marginTop="20dp"
+            android:id="@+id/email_address"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="enter your phone number"
+            android:inputType="phone"
+            android:layout_marginTop="20dp"
+            android:id="@+id/phone_number"/>
+
+
+    <CheckBox
+        android:id="@+id/cb_news_letter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subscribe to news letter"
+        android:textSize="16sp"
+        android:textColor="#A01344"
+        android:padding="8dp"
+        />
+
+    <CheckBox
+        android:id="@+id/cb_agree_to_terms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agree to the terms?"
+        android:textSize="16sp"
+        android:textColor="#4CAF50"
+        />
+<RadioGroup
+    android:id="@+id/rgGender"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <RadioButton
+        android:id="@+id/rb_male"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Male"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:padding="8dp"
+        />
+
+
+    <RadioButton
+        android:id="@+id/rb_female"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Female"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:padding="8dp"
+        />
+</RadioGroup>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="30dp"
+            android:text="Book Now" />
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="30dp"
+        android:text="More Details" />
+</LinearLayout>
+
+    </LinearLayout>
